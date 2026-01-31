@@ -1,0 +1,17 @@
+# .NET Build Artifacts
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Web files / Node
+node_modules/
+.env
+
+# Misc
+.DS_Store
+Thumbs.db
